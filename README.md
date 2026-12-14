@@ -9,6 +9,7 @@
 | 一条视频从头到尾怎么制作 | [贾队长《慌啥子嘛，慢慢来》录音室版](example/jiaduizhang-recording-room/README.md) |
 | 同一条声音如何做成国风代码动画 | [贾队长《慌啥子嘛》国风鼎香楼案例项目](example/guofeng-dingxiang-lou/README.md) |
 | 各种工具分别解决什么问题 | [视频制作技术路线总览](docs/guides/video-production-overview.md) |
+| AI 怎么自主做视频，人需要参与多少 | [代码动画复盘与自主迭代](docs/guides/ai-video-iteration.md) |
 | 大模型出的人物图如何交给代码成片 | [生成图接入现有代码成片](docs/guides/video-production-overview.md#生成图接入现有代码成片) |
 | Pillow 能做到什么，何时需要换方案 | [Pillow 与国风动漫](docs/guides/pillow-and-chinese-animation.md) |
 | 二维角色演唱、四式身段，以及转身和打斗等连续动作 | [连续动作与打斗制作技术](docs/guides/character-motion-and-fighting.md) |

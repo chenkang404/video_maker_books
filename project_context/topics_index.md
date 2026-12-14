@@ -1,5 +1,6 @@
 # 主题索引
 
+- [AI 视频自主迭代](topics/ai-video-iteration.md)
 - [知识库范围与证据约定](topics/knowledge-base-scope.md)
 - [视频技术总览](../docs/guides/video-production-overview.md)
 - [生成图接入现有代码成片](../docs/guides/video-production-overview.md#生成图接入现有代码成片)
